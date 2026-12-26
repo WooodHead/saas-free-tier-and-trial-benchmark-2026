@@ -2,8 +2,9 @@
 
 Verified **2026-12-25** entry-model breakdown across **31,298 confirmed commercial software products** covering **24 categories** — answering whether founders in your category typically ship a free tier, a time-boxed free trial, or a quote-only enterprise tier.
 
-- **Interactive pricing benchmark & free CSV sample:** https://audit.windtask.com/pricing-data
-- **Free 10-point SaaS landing page teardown:** https://audit.windtask.com/
+- **Interactive free-tier vs trial table & CSV:** https://audit.windtask.com/free-vs-trial
+- **Custom 25-competitor pricing & review pack ($20 one-time):** https://audit.windtask.com/free-vs-trial#order
+- **Interactive pricing benchmark & payment fee calculator:** [Pricing Data](https://audit.windtask.com/pricing-data) · [Stripe vs MoR Fees](https://audit.windtask.com/payment-fees) · [Top 50 Directories](https://audit.windtask.com/directories)
 - **Companion benchmarks (MIT):** [Free LLM APIs & Low-Cost VPS](https://github.com/WooodHead/free-llm-api-and-vps-2026-benchmark) · [Indie SaaS Pricing & Need-Tags](https://github.com/WooodHead/indie-saas-pricing-benchmark-2026) · [Stripe vs MoR Payment Fees CLI](https://github.com/WooodHead/saas-payment-stack-benchmark-2026) · [SaaS Growth Channels Planner](https://github.com/WooodHead/saas-growth-channels-2026-benchmark)
 
 ## Highlights (2026-12-25)
