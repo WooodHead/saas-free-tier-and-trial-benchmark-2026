@@ -58,3 +58,8 @@ python3 scripts/check_entry_model.py --category "security"
 MIT — see [LICENSE](LICENSE).
 
 *Tip: Benchmarking lean launch hosting costs too? Compare verified free LLM tiers and low-cost VPS plans at [FreeStack](https://credits.windsail.link/).*
+
+## Live Data APIs & Remote MCP
+
+- **Remote MCP (free, no key)**: `https://mcp.windtask.com/mcp` ([docs](https://mcp.windtask.com/))
+- **Bulk Pay-Per-Event API (Apify Store)**: [SaaS Pricing & Traffic Database (31k+ Tools, $4/1K)](https://apify.com/windseed/saas-pricing-traffic-intelligence)
